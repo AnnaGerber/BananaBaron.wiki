@@ -7,3 +7,5 @@ Welcome to the BananaBaron wiki!
 
 ##Technical elements##
 [Press Start 2P font](https://www.google.com/fonts#UsePlace:use/Collection:Press+Start+2P)
+[CartoDB layer for cyclone paths](https://jimsteel.cartodb.com/api/v2/viz/f67575c0-2204-11e5-a167-0e9d821ea90d/viz.json)
+[Cesium Layers tutorial](https://cesiumjs.org/2013/01/04/Cesium-Imagery-Layers-Tutorial/)
