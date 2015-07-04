@@ -17,7 +17,7 @@ http://make8bitart.com/
 
 CartoDB Cyclone Paths table name: idckmstm0s_csv_281_29
 
-[CartoDB layer for population centres](https://jimsteel.cartodb.com/api/v2/viz/0cccd872-220f-11e5-b8a8-0e018d66dc29/viz.json) (or [here for humans](http://cdb.io/1GWlvUu)
+[CartoDB layer for population centres](https://jimsteel.cartodb.com/api/v2/viz/e804679e-22a4-11e5-a167-0e9d821ea90d/viz.json) (or [here for humans](http://cdb.io/1GWlvUu)
 
 CartoDB Populations table name: QLD SUA Populations
 
