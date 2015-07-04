@@ -22,3 +22,5 @@ CartoDB Cyclone Paths table name: idckmstm0s_csv_281_29
 CartoDB Populations table name: QLD SUA Populations
 
 [JSON for QLD Floods CartoDB layer](https://jimsteel.cartodb.com/api/v2/viz/1580166a-22a4-11e5-9e58-0e9d821ea90d/viz.json) (table is disaster_events)
+
+[JSON for CartoDB layer on QLD bushfires](https://jimsteel.cartodb.com/api/v2/viz/e804679e-22a4-11e5-a167-0e9d821ea90d/viz.json) (table is disaster_events)
